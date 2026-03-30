@@ -1,0 +1,7 @@
+DECLARATION OF OPEN DEVELOPMENT
+Date: March 30, 2026
+Author: abhishek_nayak
+
+I believe that software should freedom the world. Every day, I rely on the hard work of thousands of developers through tools like the Numpy library. 
+Because I have benefited from this free sharing of knowledge, I pledge to contribute back. 
+My ultimate goal is to build solutions for to solve the problem, and when I do, I will share them openly so others can stand on my shoulders.
